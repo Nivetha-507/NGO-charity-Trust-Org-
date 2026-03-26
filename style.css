@@ -1,0 +1,140 @@
+body {
+    font-family: "Times New Roman", serif;
+    margin: 0;
+    text-align: center;
+    background: #f4f6f4;   /* Soft light olive background */
+    color: #2e3d2f;
+}
+
+/* Navigation */
+nav {
+    background: #556b2f;   /* Olive Green */
+    color: rgb(182, 224, 188);
+    padding: 15px;
+}
+
+nav h2 {
+    margin: 5px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    padding: 0;
+}
+
+nav a {
+    color: rgb(137, 141, 139);
+    text-decoration: none;
+    font-size: 16px;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* Sections */
+section {
+    padding: 50px;
+}
+
+/* Cause Cards */
+.card {
+    display: inline-block;
+    padding: 20px;
+    margin: 10px;
+    background: rgb(158, 158, 158);
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* Progress Bar */
+.progress-bar {
+    width: 60%;
+    height: 20px;
+    background: #a9eec6;
+    margin: auto;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+#progress {
+    height: 100%;
+    width: 0%;
+    background: #6b8e23;   /* Olive shade */
+}
+
+/* Impact Stats */
+.stats {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+}
+
+.stats div {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* Volunteer Form */
+.volunteer-form {
+    width: 40%;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.volunteer-form input {
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #b5b5b5;
+    font-family: "Times New Roman", serif;
+}
+
+.volunteer-form button {
+    padding: 10px;
+    border: none;
+    background: #556b2f;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+    font-family: "Times New Roman", serif;
+}
+
+.volunteer-form button:hover {
+    background: #6b8e23;
+}
+
+/* Testimonials */
+.carousel {
+    width: 50%;
+    margin: auto;
+    background: rgb(154, 245, 174);
+    padding: 20px;
+    border-radius: 10px;
+    font-style: italic;
+    box-shadow: 0 4px 10px rgba(138, 130, 130, 0.1);
+}
+
+/* PAGE TRANSITION EFFECT */
+
+body {
+    animation: fadeIn 0.8s ease-in-out;
+    
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
